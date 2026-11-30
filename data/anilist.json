@@ -360,6 +360,14 @@
     "season": "FALL"
   },
   {
+    "id": 206215,
+    "romaji": "Wu Dong Qiankun 7",
+    "english": null,
+    "native": "武动乾坤 第7季",
+    "seasonYear": 2026,
+    "season": "FALL"
+  },
+  {
     "id": 206244,
     "romaji": "Luo Xiaohei Zhan Ji: Xue Qian Pian",
     "english": null,
@@ -1057,8 +1065,8 @@
   },
   {
     "id": 191832,
-    "romaji": "Shiguang Dailiren III Part 1",
-    "english": "Link Click Season 3 Part 1",
+    "romaji": "Shiguang Dailiren III Part One",
+    "english": "Link Click Season 3",
     "native": "时光代理人 第三季 Part One",
     "seasonYear": 2026,
     "season": "SUMMER"
