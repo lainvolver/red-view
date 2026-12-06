@@ -242,7 +242,7 @@
   {
     "id": 199353,
     "romaji": "Dawang Raoming 3",
-    "english": null,
+    "english": "Master's Mercy 3",
     "native": "大王饶命 第三季",
     "seasonYear": 2026,
     "season": "FALL"
@@ -844,6 +844,14 @@
     "romaji": "Mu Shen Ji 5",
     "english": null,
     "native": "牧神记5",
+    "seasonYear": 2026,
+    "season": "FALL"
+  },
+  {
+    "id": 220663,
+    "romaji": "Oshaberi Jewelry to Kaitou no Mure (Pilot)",
+    "english": "The Chatty Jewel and the Phantom Thieves (PILOT)",
+    "native": "おしゃべりジュエリーと怪盗の群れ パイロット版",
     "seasonYear": 2026,
     "season": "FALL"
   },
